@@ -54,7 +54,7 @@ const Contact = () => {
               </h3>
 
               <div className="space-y-8">
-                <div className="benefit-item">
+                <div className="benefit-item group">
                   <div className="text-3xl">📞</div>
                   <div className="flex-1">
                     <h4 className="font-bold text-gray-900 mb-2 text-lg">
@@ -72,7 +72,7 @@ const Contact = () => {
                   </div>
                 </div>
 
-                <div className="benefit-item">
+                <div className="benefit-item group">
                   <div className="text-3xl">💬</div>
                   <div className="flex-1">
                     <h4 className="font-bold text-gray-900 mb-2 text-lg">
@@ -92,7 +92,7 @@ const Contact = () => {
                   </div>
                 </div>
 
-                <div className="benefit-item">
+                <div className="benefit-item group">
                   <div className="text-3xl">✉️</div>
                   <div className="flex-1">
                     <h4 className="font-bold text-gray-900 mb-2 text-lg">
@@ -110,7 +110,7 @@ const Contact = () => {
                   </div>
                 </div>
 
-                <div className="benefit-item">
+                <div className="benefit-item group">
                   <div className="text-3xl">📍</div>
                   <div className="flex-1">
                     <h4 className="font-bold text-gray-900 mb-2 text-lg">
@@ -268,7 +268,7 @@ const Contact = () => {
 
                 <button
                   type="submit"
-                  className="w-full btn-primary text-center"
+                  className="w-full btn-primary text-center group"
                 >
                   <span className="relative z-10 flex items-center justify-center">
                     <svg
@@ -304,7 +304,7 @@ const Contact = () => {
                 </p>
                 <a
                   href="https://maps.app.goo.gl/tia3uBfypE4hXknR7"
-                  className="btn-primary inline-block"
+                  className="btn-primary inline-block group"
                   target="_blank"
                   rel="noopener noreferrer"
                 >

@@ -24,7 +24,7 @@
 
 @layer components {
   .btn-primary {
-    @apply bg-gradient-to-r from-primary-500 to-primary-600 hover:from-primary-600 hover:to-primary-700 text-white font-semibold py-4 px-8 rounded-2xl shadow-glow hover:shadow-glow-lg transition-all duration-300 transform hover:scale-105 hover:-translate-y-1 relative overflow-hidden group;
+    @apply bg-gradient-to-r from-primary-500 to-primary-600 hover:from-primary-600 hover:to-primary-700 text-white font-semibold py-4 px-8 rounded-2xl shadow-glow hover:shadow-glow-lg transition-all duration-300 transform hover:scale-105 hover:-translate-y-1 relative overflow-hidden;
   }
 
   .btn-primary::before {
@@ -57,7 +57,7 @@
   }
 
   .service-card {
-    @apply glass-card p-8 hover:shadow-glow-lg transition-all duration-500 transform hover:scale-105 hover:-translate-y-2 group;
+    @apply glass-card p-8 hover:shadow-glow-lg transition-all duration-500 transform hover:scale-105 hover:-translate-y-2;
   }
 
   .testimonial-card {
@@ -65,7 +65,7 @@
   }
 
   .benefit-item {
-    @apply flex items-start space-x-6 p-8 rounded-2xl hover:bg-gradient-to-r hover:from-primary-50/30 hover:to-accent-50/30 transition-all duration-500 group;
+    @apply flex items-start space-x-6 p-8 rounded-2xl hover:bg-gradient-to-r hover:from-primary-50/30 hover:to-accent-50/30 transition-all duration-500;
   }
 
   .contact-input {

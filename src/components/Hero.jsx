@@ -45,7 +45,7 @@ const Hero = () => {
             <div className="flex flex-col sm:flex-row gap-6 justify-center items-center mb-12">
               <a
                 href="tel:+1-555-0123"
-                className="btn-primary text-center shimmer-border"
+                className="btn-primary text-center shimmer-border group"
               >
                 <span className="relative z-10 flex items-center">
                   <svg

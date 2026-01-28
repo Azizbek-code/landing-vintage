@@ -70,7 +70,7 @@ const Services = () => {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
           {services.map((service, index) => (
             <div key={index} className="service-card group">
-              <div className="relative mb-6">
+              <div className="relative mb-6 group">
                 <div className="absolute inset-0 bg-gradient-to-r from-primary-400 to-accent-400 rounded-2xl opacity-0 group-hover:opacity-20 transition-opacity duration-300"></div>
                 <div className="text-5xl relative z-10 transform group-hover:scale-110 transition-transform duration-300">
                   {service.icon}
